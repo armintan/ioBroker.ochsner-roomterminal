@@ -24,7 +24,7 @@
     "node": ">= 20"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
+    "@iobroker/adapter-core": "^3.5.0",
     "digest-fetch": "^3.1.1",
     "xml2js": "^0.6.2"
   },
